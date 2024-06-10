@@ -27,7 +27,7 @@ _{Lista de artefatos necessários para iniciar o projetos}_
 `</projeto>`<BR>
 
 **Exemplo de Uso do Prompt:**<BR>
-`</projeto>`
+`<projeto>`<BR>
 Contexto: Moro em uma casa com quintal amplo e recentemente adotamos um cachorro, ele é um cão médio, tem 40 quilos e mede aproximadamente 60 centímetros. Ele se chama Rex, ele 
 é alegre, gosta de brincar, correr e nadar. Ele gosta de ficar no quintal da casa, por fim pensamos em construir uma casinha de cachorro.
 
