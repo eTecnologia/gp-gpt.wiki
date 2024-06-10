@@ -1,5 +1,6 @@
 **#Comentário:**<BR>
-Este Prompt mostra quão poderoso é o GP-GPT, pois a partir da definição de um contexto de projeto, ele gerará os artefatos e documentos de Gestão de Projetos conforme definido na instrução. As tags <..></..> são utilizadas como delimitadores.
+Este Prompt mostra quão poderoso é o GP-GPT, pois, a partir da definição de informações-chave do projeto, ele gerará os artefatos e documentos que são
+necessários para a Gestão de Projetos conforme definido na instrução. As tags <..></..> são utilizadas como delimitadores.
 
 **Modelo de Prompt:**<BR>
 `<projeto>`<BR>
