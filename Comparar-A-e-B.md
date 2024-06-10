@@ -8,4 +8,4 @@ Faça uma comparação entre _{Informe o primeiro item que você quer comparar}_
 **Exemplos de Uso do Prompt:**
 - Faça uma comparação entre **Abordagem Preditiva** e **Abordagem Adaptativa** e em seguida faça uma tabela comparativa para mostrar as principais diferenças e igualdades das características dos itens comparados. Use uma linguagem simples para facilitar o entendimento.
 
-- Faça uma comparação entre **Scope Creep** e **Scope** e em seguida faça uma tabela comparativa para mostrar as principais diferenças e igualdades das características dos itens comparados. Use uma linguagem simples para facilitar o entendimento.
+- Faça uma comparação entre **Guia PMBOK v6** e **Guia PMBOK v7** e em seguida faça uma tabela comparativa para mostrar as principais diferenças e igualdades das características dos itens comparados. Use uma linguagem simples para facilitar o entendimento.
