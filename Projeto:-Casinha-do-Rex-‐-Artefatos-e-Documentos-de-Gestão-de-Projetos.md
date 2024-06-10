@@ -1,7 +1,7 @@
 **#Comentário:**<BR>
 Este Prompt mostra quão poderoso é o GP-GPT, pois a partir da definição de um contexto de projeto, ele gerará os artefatos e documentos de Gestão de Projetos conforme definido na instrução. As tags <..></..> são utilizadas como delimitadores.
 
-**Modelo de Prompt**<BR>
+**Modelo de Prompt:**<BR>
 `<projeto>`<BR>
 Nome: Qual é nome do projeto?<BR>
 _{Defina um nome para o projeto}_
@@ -27,7 +27,7 @@ _{Lista de artefatos necessários para iniciar o projetos}_
 `</projeto>`<BR>
 
 **Exemplo de Uso do Prompt:**<BR>
-`<projeto>
+`</projeto>`
 Contexto: Moro em uma casa com quintal amplo e recentemente adotamos um cachorro, ele é um cão médio, tem 40 quilos e mede aproximadamente 60 centímetros. Ele se chama Rex, ele 
 é alegre, gosta de brincar, correr e nadar. Ele gosta de ficar no quintal da casa, por fim pensamos em construir uma casinha de cachorro.
 
