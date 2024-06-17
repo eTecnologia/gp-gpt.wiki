@@ -3,7 +3,7 @@
 <strong>Exibir o Menu principal<strong>:
   - Digite apenas: menu
 - Exemplos de Prompts
-  - clique no link para ver modelos de prompts
+  - clique no link para ver modelos de prompts [Modelos de Prompts](https://github.com/eTecnologia/gp-gpt/wiki)
 - Fale conosco:
   - Enviei um e-mail para rildo.santos@etecnologia.com.br
 <BR>
