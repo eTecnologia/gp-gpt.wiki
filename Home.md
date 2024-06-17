@@ -1,7 +1,7 @@
 Bem-vindo a gp-gpt wiki!
 
-Como usar o GP-GPT
-
+[Como usar o GP-GPT](https://github.com/eTecnologia/gp-gpt/wiki/Como-usar-GP%E2%80%90GPT)<BR>
+<BR>
 **Lista de Prompts para Gestão de Projeto com GP-GPT:**
 
 [Comparar A x B](https://github.com/eTecnologia/gp-gpt/wiki/Comparar-A-e-B)
