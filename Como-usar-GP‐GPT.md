@@ -10,8 +10,8 @@ Exibir o Menu principal:
 <strong>O que podemos fazer com GP-GPT?</strong><BR>
 Esclarecer Dúvidas e Solicitação de Explicação:<BR>
 - Esclarecer dúvidas sobre Gestão de Projetos, sobre modelo PMI/PMBOK, Prince2 v7 e Métodos Ágeis. 
-- Solicitar explicação de conceitos, fundamentos, temas ou assuntos. Geralmente as explicações são detalhadas e apresentam exemplos.
---
+- Solicitar explicação de conceitos, fundamentos, temas ou assuntos. Geralmente as explicações são detalhadas e apresentam exemplos.<BR>
+<BR>
 <strong>Usar Copiloto de Gestão de Projetos**</strong><BR>
 O Copiloto é um assistente do Gerente de Projeto ela ajudará a fazer atividades do dia a dia do gerenciamento de projetos, tais como: 
 - Plano de Projeto, EAP, Cronograma, Lista de Requisitos, Plano de Comunicação, Plano de Risco, Plano de Qualidade entre outras atividades do gerenciamento de projeto.<BR>
