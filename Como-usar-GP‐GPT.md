@@ -1,10 +1,15 @@
 **Como Usar GP-GPT**<BR>
 <BR>
-<strong>Exibir o Menu principal<strong>:
-  - Digite apenas: menu
-- Exemplos de Prompts
-  - clique no link para ver [Modelos de Prompts](https://github.com/eTecnologia/gp-gpt/wiki)
-- Fale conosco:
+<strong>Comandos</strong>:
+  - Ver menu principal digite: <mark><b>menu</b></mark><BR>
+  - Aprender como usar digite: <mark><b>como usar</b></mark><BR>
+  - Para continuar caso a conversa anterior, caso tenha sido interrompida: <mark><b>continue</b></mark><BR>
+  - Começar uma nova sessão: <mark><b>iniciar uma nossa sessão</b><mark> 
+
+<strong>Exemplos de Prompts</strong><BR>
+  - clique no link para ver [Modelos de Prompts](https://github.com/eTecnologia/gp-gpt/wiki)<BR>
+
+<strong>Fale conosco:</strong>
   - Enviei um e-mail para rildo.santos@etecnologia.com.br
 <BR>
 <strong>O que podemos fazer com GP-GPT?</strong><BR>
