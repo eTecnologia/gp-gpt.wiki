@@ -43,11 +43,11 @@ Custo: O orçamento estimado R$ 1.000,00
 Quem: As principais partes interessadas são o Rex e família
 
 `</projeto>`<BR>
-
-<papel>
-Agir como um Gerente de Projeto experiente.
-<papel>
-
+<BR>
+`<papel>`<BR>
+Agir como um Gerente de Projeto experiente.<BR>
+`</papel>`
+<BR>
 **Instrução:**<BR>
 Fazer o Plano de Projeto, o Cronograma no formato de uma tabela e Estrutura Analitica do Projeto (WBS) para o projeto descrito nas tags `<projeto>`
 `</projeto>`
