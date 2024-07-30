@@ -1,6 +1,7 @@
 **#Comentário:**<BR>
 Este Prompt mostra quão poderoso é o GP-GPT, pois, a partir da definição de informações-chave do projeto, ele gerará os artefatos e documentos que são
-necessários para a Gestão de Projetos conforme definido na instrução. As tags <..></..> são utilizadas como delimitadores.
+necessários para a Gestão de Projetos conforme definido na instrução. As tags <..></..> são utilizadas como delimitadores. E ainda é definido o "papel"
+que mostra como GPT deverá agir para responder as instruções.
 
 **Modelo de Prompt:**<BR>
 `<projeto>`<BR>
@@ -42,6 +43,10 @@ Custo: O orçamento estimado R$ 1.000,00
 Quem: As principais partes interessadas são o Rex e família
 
 `</projeto>`<BR>
+
+<papel>
+Agir como um Gerente de Projeto experiente.
+<papel>
 
 **Instrução:**<BR>
 Fazer o Plano de Projeto, o Cronograma no formato de uma tabela e Estrutura Analitica do Projeto (WBS) para o projeto descrito nas tags `<projeto>`
