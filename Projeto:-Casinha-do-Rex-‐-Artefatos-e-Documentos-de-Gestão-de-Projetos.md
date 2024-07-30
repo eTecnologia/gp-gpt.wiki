@@ -48,6 +48,7 @@ Quem: As principais partes interessadas são o Rex e família
 Agir como um Gerente de Projeto experiente.<BR>
 `</papel>`
 <BR>
+<BR>
 **Instrução:**<BR>
 Fazer o Plano de Projeto, o Cronograma no formato de uma tabela e Estrutura Analitica do Projeto (WBS) para o projeto descrito nas tags `<projeto>`
 `</projeto>`
