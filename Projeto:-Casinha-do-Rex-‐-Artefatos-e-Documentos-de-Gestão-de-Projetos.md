@@ -33,6 +33,8 @@ _{Lista de artefatos necessários para iniciar o projetos}_
 Contexto: Moro em uma casa com quintal amplo e recentemente adotamos um cachorro, ele é um cão médio, tem 40 quilos e mede aproximadamente 60 centímetros. Ele se chama Rex, ele 
 é alegre, gosta de brincar, correr e nadar. Ele gosta de ficar no quintal da casa, por fim pensamos em construir uma casinha de cachorro.
 
+Premissas: As ferramentas necessárias para a construação da casinha estão disponíveis.
+
 Escopo: O que deve ser entregue no final do projeto e com quais caracteristicas?
 Construção de ma casinha para Rex utilizando materiais reciclados. Ela deve que ser confortável, segura, ser fácil de limpar e lavável.
 
@@ -49,6 +51,29 @@ Agir como um Gerente de Projeto experiente.<BR>
 `</papel>`
 <BR>
 <BR>
-**Instrução:**<BR>
+**Instruções:**<BR>
 Fazer o Plano de Projeto, o Cronograma no formato de uma tabela e Estrutura Analitica do Projeto (WBS) para o projeto descrito nas tags `<projeto>`
 `</projeto>`
+Elaborar o Cronograma no formato de uma tabela para o projeto descrito nas tags `<projeto>` `</projeto>`
+
+Desenvolver a Estrutura Analitica do Projeto (WBS) para o projeto descrito nas tags `<projeto>` `</projeto>`
+
+Fazer o Plano de Requisitos funcionais e não funcionais do produto do projeto descrito nas tags `<projeto>` `</projeto>`
+
+Elaborar a lista de materiais que serão necessários para entregar o produto do projeto do descrito nas tags `<projeto>` `</projeto>`
+
+Fazer Plano de Custos para entregar o produto do descrito nas tags `<projeto>` `</projeto>`
+
+Elaborar o Plano de Alocação da Equipe de Projetos. Exemplo: A mão será a gerente de projeto, o pai e os filhos farão parte da 
+equipe de projeto
+
+Construa um Plano de Gerenciamento de Risco, considerano que o Rex é cliente do projeto e ele pode não gostar da casinha. O plano
+deverá identificar os principais eventos de risco do projeto e propostas de plano de ação para mitiga-los baseado nas informações
+do projeto descrito nas tags `<projeto>` `</projeto>`
+
+Faço um Plano de Gerenciamento de Restrição, elabore proposta/planos de ação para gerenciar as restrições do projeto descrito nas tags `<projeto>` `</projeto>`
+
+Elabore o Plano de Qualidade para inspecionar e validar as entregas do projeto. O Plano de deverá apresentar uma lista de critérios de aceitação
+para cada entrega do projeto, a lista deve ser formatada e exibida como check-list
+
+
