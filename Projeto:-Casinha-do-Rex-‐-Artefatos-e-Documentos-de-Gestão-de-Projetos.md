@@ -14,7 +14,7 @@ _{Descreva a situação atual}_
 Escopo: O que deve ser entregue no final do projeto e com quais características?<BR>
 _{Defina o escopo e principais caracteristicas do produto do projetos}_
 
-Prazo: Qual é o prazo de entrega do produto projeto?<BR>
+Prazo: Qual é o prazo de entrega do produto do projeto?<BR>
 _{Estabeleça um prazo para entrega do produto a situação atual}_
 
 Custo: Qual é valor estimado do orçamento disponível para realização do projeto?<BR>
@@ -63,7 +63,7 @@ Elaborar a lista de materiais que serão necessários para entregar o produto do
 
 Fazer Plano de Custos para entregar o produto do descrito nas tags `<projeto>` `</projeto>`
 
-Elaborar o Plano de Alocação da Equipe de Projetos. Exemplo: A mão será a gerente de projeto, o pai e os filhos farão parte da 
+Elaborar o Plano de Alocação da Equipe de Projetos. Exemplo: A mãe será a gerente de projeto, o pai e os filhos farão parte da 
 equipe de projeto
 
 Construa um Plano de Gerenciamento de Risco, considerando que o Rex é cliente do projeto e ele pode não gostar da casinha. O plano
@@ -73,6 +73,6 @@ do projeto descrito nas tags `<projeto>` `</projeto>`
 Faço um Plano de Gerenciamento de Restrição, elabore propostas/planos de ação para gerenciar as restrições do projeto descrito nas tags `<projeto>` `</projeto>`
 
 Elabore o Plano de Qualidade para inspecionar e validar as entregas do projeto. O Plano de deverá apresentar uma lista de critérios de aceitação
-para cada entrega do projeto, a lista deve ser formatada e exibida como check-list
+para cada entrega do projeto, a lista deve ser formatada e exibida como check-list do projeto descrito nas tags `<projeto>` `</projeto>`
 
 
